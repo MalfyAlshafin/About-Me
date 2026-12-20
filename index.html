@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Me — Links</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Custom Difference Cursor -->
+  <div class="cursor" id="cursor"></div>
+
+  <!-- Architectural Background Grid Canvas -->
+  <canvas id="gridCanvas"></canvas>
+
+  <!-- Top Bar -->
+  <header class="topbar">
+    <span class="status">
+      <span class="status-dot"></span> ONLINE / WEST JAVA, ID
+    </span>
+    <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">
+      PAPER WHITE
+    </button>
+  </header>
+
+  <!-- Main Center Card -->
+  <main class="container">
+    <section class="profile-section reveal">
+      <div class="avatar-box">
+        <!-- Ganti dengan tag <img src="foto-kamu.jpg" alt="Foto Profil" /> kalau mau pakai foto -->
+        <span class="avatar-initial">POYY</span>
+      </div>
+      <h1 class="profile-name">MALFY ALSHAFIN</h1>
+      <p class="profile-bio">
+        Just someone who enjoys building things, playing Roblox, listening to music on loop, and exploring cool tech.
+      </p>
+    </section>
+
+    <section class="links-section">
+      <!-- TikTok -->
+      <a href="https://www.tiktok.com/@dracomalfyyyy?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener noreferrer" class="link-item reveal">
+        <span class="link-index">01</span>
+        <span class="link-name">TIKTOK</span>
+        <span class="link-handle">@M-</span>
+        <span class="link-arrow">↗</span>
+      </a>
+
+      <!-- Instagram -->
+      <a href="https://www.instagram.com/malshaf_?avpt=MWRoOXI3bzZ4anlxOA==" target="_blank" rel="noopener noreferrer" class="link-item reveal">
+        <span class="link-index">02</span>
+        <span class="link-name">INSTAGRAM</span>
+        <span class="link-handle">@malshaf_</span>
+        <span class="link-arrow">↗</span>
+      </a>
+
+      <!-- Discord (Copy Username) -->
+      <button type="button" class="link-item reveal" id="discordBtn" data-username="malpoyy">
+        <span class="link-index">03</span>
+        <span class="link-name">DISCORD</span>
+        <span class="link-handle" id="discordLabel">malpoyy</span>
+        <span class="link-arrow">⧉</span>
+      </button>
+
+      <!-- Roblox -->
+      <a href="https://www.roblox.com/users/1128459517/profile" target="_blank" rel="noopener noreferrer" class="link-item reveal">
+        <span class="link-index">04</span>
+        <span class="link-name">ROBLOX</span>
+        <span class="link-handle">@username_roblox</span>
+        <span class="link-arrow">↗</span>
+      </a>
+
+      <!-- Spotify -->
+      <a href="https://open.spotify.com/user/3u1ue4klox4tynbleye8lm6oi?si=eefffecee8a1460f" target="_blank" rel="noopener noreferrer" class="link-item reveal">
+        <span class="link-index">05</span>
+        <span class="link-name">SPOTIFY</span>
+        <span class="link-handle">malpoy</span>
+        <span class="link-arrow">↗</span>
+      </a>
+    </section>
+
+    <footer class="footer reveal">
+      <span>© 2023</span>
+      <span id="liveClock">00:00:00 WIB</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
